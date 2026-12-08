@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.9"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-185313-uhew",
+      "title": "Typemander",
+      "commanders": [
+        "Typemander"
+      ],
+      "guild": {
+        "id": "28680AEB-6963-E611-80D4-E4115BDFF975",
+        "name": "Mada",
+        "tag": "Mada"
+      },
+      "dateStart": "2026-12-07T23:53:13.000Z",
+      "dateEnd": "2026-12-08T00:59:23.871Z",
+      "dateLabel": "12/7/2026, 6:53:13 PM - 12/7/2026, 7:59:23 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261207-185313-uhew",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 34
+      }
+    },
     {
       "id": "20261027-201451-g29f",
       "title": "Hádán",
