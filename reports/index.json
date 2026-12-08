@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-224841-2808",
+      "title": "Backlighting",
+      "commanders": [
+        "Backlighting"
+      ],
+      "guild": {
+        "id": "762DCAAC-B403-F111-BB22-12A0968B4CAD",
+        "name": "Thevoicesinmyheadaretooloudahhh",
+        "tag": "œœœœ"
+      },
+      "dateStart": "2026-12-08T03:48:41.000Z",
+      "dateEnd": "2026-12-08T04:23:54.286Z",
+      "dateLabel": "12/7/2026, 10:48:41 PM - 12/7/2026, 11:23:54 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261207-224841-2808",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261207-185313-uhew",
       "title": "Typemander",
       "commanders": [
