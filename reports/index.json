@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261208-200810-d80l",
+      "title": "Backlighting",
+      "commanders": [
+        "Backlighting"
+      ],
+      "guild": {
+        "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
+        "name": "Destroyers Of Legion",
+        "tag": "DOL"
+      },
+      "dateStart": "2026-12-09T01:08:10.000Z",
+      "dateEnd": "2026-12-09T02:09:41.086Z",
+      "dateLabel": "12/8/2026, 8:08:10 PM - 12/8/2026, 9:09:41 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261208-200810-d80l",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0.18181818181818182,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 6,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261208-200810-xpma",
       "title": "Backlighting",
       "commanders": [
