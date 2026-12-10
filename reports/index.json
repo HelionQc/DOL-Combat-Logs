@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261209-185146-er9y",
+      "title": "Penguinz Is Chilly",
+      "commanders": [
+        "Penguinz Is Chilly"
+      ],
+      "guild": {
+        "id": "016D9407-EDBB-EA11-81A8-83C7278578E0",
+        "name": "Stressin",
+        "tag": "PPT"
+      },
+      "dateStart": "2026-12-09T23:51:46.000Z",
+      "dateEnd": "2026-12-10T00:26:11.065Z",
+      "dateLabel": "12/9/2026, 6:51:46 PM - 12/9/2026, 7:26:11 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261209-185146-er9y",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0.5555555555555556,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 20,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 17,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 8,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 30,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261209-185146-6fx2",
       "title": "Penguinz Is Chilly",
       "commanders": [
