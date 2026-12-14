@@ -9,32 +9,32 @@
   },
   "entries": [
     {
-      "id": "20261213-190533-6hjz",
-      "title": "Likeacheesecake",
+      "id": "20261213-222841-sokn",
+      "title": "Penguinz Is Chilly",
       "commanders": [
-        "Likeacheesecake"
+        "Penguinz Is Chilly"
       ],
       "guild": {
         "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
         "name": "Nodes First",
         "tag": "BOIS"
       },
-      "dateStart": "2026-12-14T00:05:33.000Z",
-      "dateEnd": "2026-12-14T00:44:00.446Z",
-      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 7:44:00 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-6hjz",
+      "dateStart": "2026-12-14T03:28:41.000Z",
+      "dateEnd": "2026-12-14T04:23:57.242Z",
+      "dateLabel": "12/13/2026, 10:28:41 PM - 12/13/2026, 11:23:57 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-222841-sokn",
       "publishedBy": "HelionQc",
       "summary": {
         "borderlandsPct": 0,
         "mapSlices": [
           {
             "name": "Eternal Battlegrounds",
-            "value": 44,
+            "value": 13,
             "color": "#ffffff"
           }
         ],
-        "avgSquadSize": 24,
-        "avgEnemySize": 44
+        "avgSquadSize": 11,
+        "avgEnemySize": 35
       }
     },
     {
@@ -117,6 +117,35 @@
           {
             "name": "Eternal Battlegrounds",
             "value": 30,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 48
+      }
+    },
+    {
+      "id": "20261213-190533-6hjz",
+      "title": "Likeacheesecake",
+      "commanders": [
+        "Likeacheesecake"
+      ],
+      "guild": {
+        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
+        "name": "Nodes First",
+        "tag": "BOIS"
+      },
+      "dateStart": "2026-12-14T00:05:33.000Z",
+      "dateEnd": "2026-12-14T02:05:44.346Z",
+      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 9:05:44 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-6hjz",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
             "color": "#ffffff"
           }
         ],
@@ -842,6 +871,29 @@
       }
     },
     {
+      "id": "20260706-044723-ak3t",
+      "title": "Brax Play Havoc",
+      "commanders": [
+        "Brax Play Havoc"
+      ],
+      "dateStart": "2026-07-06T08:47:23.000Z",
+      "dateEnd": "2026-07-06T09:33:58.000Z",
+      "dateLabel": "7/6/2026, 4:47:23 AM - 7/6/2026, 5:33:58 AM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20260706-044723-ak3t",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 18
+      }
+    },
+    {
       "id": "20260704-023752-2lz3",
       "title": "Brax Play Havoc, Brax The Furrious",
       "commanders": [
@@ -891,29 +943,6 @@
         ],
         "avgSquadSize": 7,
         "avgEnemySize": 31
-      }
-    },
-    {
-      "id": "20260706-044723-ak3t",
-      "title": "Brax Play Havoc",
-      "commanders": [
-        "Brax Play Havoc"
-      ],
-      "dateStart": "2026-07-06T08:47:23.000Z",
-      "dateEnd": "2026-07-06T09:33:58.000Z",
-      "dateLabel": "7/6/2026, 4:47:23 AM - 7/6/2026, 5:33:58 AM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20260706-044723-ak3t",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 17,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 13,
-        "avgEnemySize": 18
       }
     }
   ]
