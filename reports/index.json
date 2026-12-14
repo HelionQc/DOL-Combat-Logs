@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261213-190533-oczb",
+      "title": "Likeacheesecake",
+      "commanders": [
+        "Likeacheesecake"
+      ],
+      "guild": {
+        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
+        "name": "Nodes First",
+        "tag": "BOIS"
+      },
+      "dateStart": "2026-12-14T00:05:33.000Z",
+      "dateEnd": "2026-12-14T00:44:00.446Z",
+      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 7:44:00 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-oczb",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 30,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 48
+      }
+    },
+    {
       "id": "20261209-185146-er9y",
       "title": "Penguinz Is Chilly",
       "commanders": [
