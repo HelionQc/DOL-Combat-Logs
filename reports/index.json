@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261214-191529-yc25",
+      "title": "Penguinz Is Chilly",
+      "commanders": [
+        "Penguinz Is Chilly"
+      ],
+      "guild": {
+        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
+        "name": "Nodes First",
+        "tag": "BOIS"
+      },
+      "dateStart": "2026-12-15T00:15:29.000Z",
+      "dateEnd": "2026-12-15T01:31:12.353Z",
+      "dateLabel": "12/14/2026, 7:15:29 PM - 12/14/2026, 8:31:12 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261214-191529-yc25",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0.043478260869565216,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 57
+      }
+    },
+    {
       "id": "20261213-222841-sokn",
       "title": "Penguinz Is Chilly",
       "commanders": [
