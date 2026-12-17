@@ -9,521 +9,6 @@
   },
   "entries": [
     {
-      "id": "20261216-185634-031l",
-      "title": "Penguinz Is Chilly, Yungdra",
-      "commanders": [
-        "Penguinz Is Chilly",
-        "Yungdra"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-16T23:56:34.000Z",
-      "dateEnd": "2026-12-17T00:54:30.782Z",
-      "dateLabel": "12/16/2026, 6:56:34 PM - 12/16/2026, 7:54:30 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261216-185634-031l",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 31,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 29,
-        "avgEnemySize": 45
-      }
-    },
-    {
-      "id": "20261214-191529-yc25",
-      "title": "Penguinz Is Chilly",
-      "commanders": [
-        "Penguinz Is Chilly"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-15T00:15:29.000Z",
-      "dateEnd": "2026-12-15T01:31:12.353Z",
-      "dateLabel": "12/14/2026, 7:15:29 PM - 12/14/2026, 8:31:12 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261214-191529-yc25",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.043478260869565216,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 22,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Green Borderlands",
-            "value": 1,
-            "color": "#22c55e"
-          }
-        ],
-        "avgSquadSize": 37,
-        "avgEnemySize": 57
-      }
-    },
-    {
-      "id": "20261213-222841-sokn",
-      "title": "Penguinz Is Chilly",
-      "commanders": [
-        "Penguinz Is Chilly"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-14T03:28:41.000Z",
-      "dateEnd": "2026-12-14T04:23:57.242Z",
-      "dateLabel": "12/13/2026, 10:28:41 PM - 12/13/2026, 11:23:57 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-222841-sokn",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 13,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 11,
-        "avgEnemySize": 35
-      }
-    },
-    {
-      "id": "20261213-190533-kk2c",
-      "title": "Likeacheesecake",
-      "commanders": [
-        "Likeacheesecake"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-14T00:05:33.000Z",
-      "dateEnd": "2026-12-14T00:44:00.446Z",
-      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 7:44:00 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-kk2c",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 30,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 29,
-        "avgEnemySize": 48
-      }
-    },
-    {
-      "id": "20261213-190533-u8l8",
-      "title": "Likeacheesecake",
-      "commanders": [
-        "Likeacheesecake"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-14T00:05:33.000Z",
-      "dateEnd": "2026-12-14T00:44:00.446Z",
-      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 7:44:00 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-u8l8",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 30,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 29,
-        "avgEnemySize": 48
-      }
-    },
-    {
-      "id": "20261213-190533-oczb",
-      "title": "Likeacheesecake",
-      "commanders": [
-        "Likeacheesecake"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-14T00:05:33.000Z",
-      "dateEnd": "2026-12-14T00:44:00.446Z",
-      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 7:44:00 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-oczb",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 30,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 29,
-        "avgEnemySize": 48
-      }
-    },
-    {
-      "id": "20261213-190533-6hjz",
-      "title": "Likeacheesecake",
-      "commanders": [
-        "Likeacheesecake"
-      ],
-      "guild": {
-        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
-        "name": "Nodes First",
-        "tag": "BOIS"
-      },
-      "dateStart": "2026-12-14T00:05:33.000Z",
-      "dateEnd": "2026-12-14T02:05:44.346Z",
-      "dateLabel": "12/13/2026, 7:05:33 PM - 12/13/2026, 9:05:44 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261213-190533-6hjz",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 31,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 29,
-        "avgEnemySize": 48
-      }
-    },
-    {
-      "id": "20261209-185146-er9y",
-      "title": "Penguinz Is Chilly",
-      "commanders": [
-        "Penguinz Is Chilly"
-      ],
-      "guild": {
-        "id": "016D9407-EDBB-EA11-81A8-83C7278578E0",
-        "name": "Stressin",
-        "tag": "PPT"
-      },
-      "dateStart": "2026-12-09T23:51:46.000Z",
-      "dateEnd": "2026-12-10T00:26:11.065Z",
-      "dateLabel": "12/9/2026, 6:51:46 PM - 12/9/2026, 7:26:11 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261209-185146-er9y",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.5555555555555556,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 20,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Green Borderlands",
-            "value": 17,
-            "color": "#22c55e"
-          },
-          {
-            "name": "Blue Borderlands",
-            "value": 8,
-            "color": "#3b82f6"
-          }
-        ],
-        "avgSquadSize": 30,
-        "avgEnemySize": 35
-      }
-    },
-    {
-      "id": "20261209-185146-6fx2",
-      "title": "Penguinz Is Chilly",
-      "commanders": [
-        "Penguinz Is Chilly"
-      ],
-      "guild": {
-        "id": "016D9407-EDBB-EA11-81A8-83C7278578E0",
-        "name": "Stressin",
-        "tag": "PPT"
-      },
-      "dateStart": "2026-12-09T23:51:46.000Z",
-      "dateEnd": "2026-12-10T00:26:11.065Z",
-      "dateLabel": "12/9/2026, 6:51:46 PM - 12/9/2026, 7:26:11 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261209-185146-6fx2",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.5555555555555556,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 20,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Green Borderlands",
-            "value": 17,
-            "color": "#22c55e"
-          },
-          {
-            "name": "Blue Borderlands",
-            "value": 8,
-            "color": "#3b82f6"
-          }
-        ],
-        "avgSquadSize": 30,
-        "avgEnemySize": 35
-      }
-    },
-    {
-      "id": "20261208-200810-g30a",
-      "title": "Backlighting",
-      "commanders": [
-        "Backlighting"
-      ],
-      "guild": {
-        "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
-      },
-      "dateStart": "2026-12-09T01:08:10.000Z",
-      "dateEnd": "2026-12-09T02:09:41.086Z",
-      "dateLabel": "12/8/2026, 8:08:10 PM - 12/8/2026, 9:09:41 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261208-200810-g30a",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.16666666666666666,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 30,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Red Borderlands",
-            "value": 6,
-            "color": "#ef4444"
-          }
-        ],
-        "avgSquadSize": 21,
-        "avgEnemySize": 39
-      }
-    },
-    {
-      "id": "20261208-200810-juuc",
-      "title": "Backlighting",
-      "commanders": [
-        "Backlighting"
-      ],
-      "guild": {
-        "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
-      },
-      "dateStart": "2026-12-09T01:08:10.000Z",
-      "dateEnd": "2026-12-09T02:09:41.086Z",
-      "dateLabel": "12/8/2026, 8:08:10 PM - 12/8/2026, 9:09:41 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261208-200810-juuc",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.16666666666666666,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 30,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Red Borderlands",
-            "value": 6,
-            "color": "#ef4444"
-          }
-        ],
-        "avgSquadSize": 21,
-        "avgEnemySize": 39
-      }
-    },
-    {
-      "id": "20261208-200810-lube",
-      "title": "Backlighting",
-      "commanders": [
-        "Backlighting"
-      ],
-      "guild": {
-        "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
-      },
-      "dateStart": "2026-12-09T01:08:10.000Z",
-      "dateEnd": "2026-12-09T02:09:41.086Z",
-      "dateLabel": "12/8/2026, 8:08:10 PM - 12/8/2026, 9:09:41 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261208-200810-lube",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.16666666666666666,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 30,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Red Borderlands",
-            "value": 6,
-            "color": "#ef4444"
-          }
-        ],
-        "avgSquadSize": 21,
-        "avgEnemySize": 39
-      }
-    },
-    {
-      "id": "20261208-200810-d80l",
-      "title": "Backlighting",
-      "commanders": [
-        "Backlighting"
-      ],
-      "guild": {
-        "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
-      },
-      "dateStart": "2026-12-09T01:08:10.000Z",
-      "dateEnd": "2026-12-09T02:09:41.086Z",
-      "dateLabel": "12/8/2026, 8:08:10 PM - 12/8/2026, 9:09:41 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261208-200810-d80l",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.18181818181818182,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 27,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Red Borderlands",
-            "value": 6,
-            "color": "#ef4444"
-          }
-        ],
-        "avgSquadSize": 19,
-        "avgEnemySize": 37
-      }
-    },
-    {
-      "id": "20261208-200810-xpma",
-      "title": "Backlighting",
-      "commanders": [
-        "Backlighting"
-      ],
-      "guild": {
-        "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
-      },
-      "dateStart": "2026-12-09T01:08:10.000Z",
-      "dateEnd": "2026-12-09T02:09:41.086Z",
-      "dateLabel": "12/8/2026, 8:08:10 PM - 12/8/2026, 9:09:41 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261208-200810-xpma",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0.18181818181818182,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 27,
-            "color": "#ffffff"
-          },
-          {
-            "name": "Red Borderlands",
-            "value": 6,
-            "color": "#ef4444"
-          }
-        ],
-        "avgSquadSize": 19,
-        "avgEnemySize": 37
-      }
-    },
-    {
-      "id": "20261207-224841-2808",
-      "title": "Backlighting",
-      "commanders": [
-        "Backlighting"
-      ],
-      "guild": {
-        "id": "762DCAAC-B403-F111-BB22-12A0968B4CAD",
-        "name": "Thevoicesinmyheadaretooloudahhh",
-        "tag": "œœœœ"
-      },
-      "dateStart": "2026-12-08T03:48:41.000Z",
-      "dateEnd": "2026-12-08T04:23:54.286Z",
-      "dateLabel": "12/7/2026, 10:48:41 PM - 12/7/2026, 11:23:54 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261207-224841-2808",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 31,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 13,
-        "avgEnemySize": 40
-      }
-    },
-    {
-      "id": "20261207-185313-uhew",
-      "title": "Typemander",
-      "commanders": [
-        "Typemander"
-      ],
-      "guild": {
-        "id": "28680AEB-6963-E611-80D4-E4115BDFF975",
-        "name": "Mada",
-        "tag": "Mada"
-      },
-      "dateStart": "2026-12-07T23:53:13.000Z",
-      "dateEnd": "2026-12-08T00:59:23.871Z",
-      "dateLabel": "12/7/2026, 6:53:13 PM - 12/7/2026, 7:59:23 PM",
-      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261207-185313-uhew",
-      "publishedBy": "HelionQc",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 27,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 15,
-        "avgEnemySize": 34
-      }
-    },
-    {
       "id": "20261027-201451-g29f",
       "title": "Hádán",
       "commanders": [
@@ -531,8 +16,8 @@
       ],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-10-28T00:14:51.000Z",
       "dateEnd": "2026-10-28T01:04:19.960Z",
@@ -565,8 +50,8 @@
       ],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-10-27T00:08:39.000Z",
       "dateEnd": "2026-10-27T00:26:54.949Z",
@@ -599,8 +84,8 @@
       ],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-10-21T00:04:04.000Z",
       "dateEnd": "2026-10-21T00:38:27.355Z",
@@ -638,8 +123,8 @@
       ],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-10-19T23:28:37.000Z",
       "dateEnd": "2026-10-20T00:03:31.181Z",
@@ -677,8 +162,8 @@
       ],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-10-19T01:20:19.000Z",
       "dateEnd": "2026-10-19T02:01:22.833Z",
@@ -812,8 +297,8 @@
       ],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-09-29T23:47:59.000Z",
       "dateEnd": "2026-09-30T00:20:09.346Z",
@@ -843,8 +328,8 @@
       "commanders": [],
       "guild": {
         "id": "B954FD9A-9599-404E-A6F6-C74648867E86",
-        "name": "Destroyers Of Legion",
-        "tag": "DOL"
+        "name": "Battletoads",
+        "tag": "bTd"
       },
       "dateStart": "2026-09-28T23:45:16.000Z",
       "dateEnd": "2026-09-29T00:46:23.243Z",
