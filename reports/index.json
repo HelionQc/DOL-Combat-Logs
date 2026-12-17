@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261216-185634-031l",
+      "title": "Penguinz Is Chilly, Yungdra",
+      "commanders": [
+        "Penguinz Is Chilly",
+        "Yungdra"
+      ],
+      "guild": {
+        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
+        "name": "Nodes First",
+        "tag": "BOIS"
+      },
+      "dateStart": "2026-12-16T23:56:34.000Z",
+      "dateEnd": "2026-12-17T00:54:30.782Z",
+      "dateLabel": "12/16/2026, 6:56:34 PM - 12/16/2026, 7:54:30 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261216-185634-031l",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261214-191529-yc25",
       "title": "Penguinz Is Chilly",
       "commanders": [
