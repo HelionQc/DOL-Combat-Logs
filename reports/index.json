@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-181850-98gu",
+      "title": "Typemander",
+      "commanders": [
+        "Typemander"
+      ],
+      "guild": {
+        "id": "28680AEB-6963-E611-80D4-E4115BDFF975",
+        "name": "Mada",
+        "tag": "Mada"
+      },
+      "dateStart": "2026-12-20T23:18:50.000Z",
+      "dateEnd": "2026-12-21T00:16:22.037Z",
+      "dateLabel": "12/20/2026, 6:18:50 PM - 12/20/2026, 7:16:22 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261220-181850-98gu",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261216-185634-031l",
       "title": "Penguinz Is Chilly, Yungdra",
       "commanders": [
