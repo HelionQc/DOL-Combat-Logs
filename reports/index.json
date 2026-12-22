@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261221-211634-lbpq",
+      "title": "Backlighting",
+      "commanders": [
+        "Backlighting"
+      ],
+      "guild": {
+        "id": "016D9407-EDBB-EA11-81A8-83C7278578E0",
+        "name": "Stressin",
+        "tag": "PPT"
+      },
+      "dateStart": "2026-12-22T02:16:34.000Z",
+      "dateEnd": "2026-12-22T03:20:45.152Z",
+      "dateLabel": "12/21/2026, 9:16:34 PM - 12/21/2026, 10:20:45 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261221-211634-lbpq",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 47
+      }
+    },
+    {
       "id": "20261221-181801-0afm",
       "title": "Penguinz Is Chilly",
       "commanders": [
