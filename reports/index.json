@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261223-173328-4h5m",
+      "title": "Likeacheesecake",
+      "commanders": [
+        "Likeacheesecake"
+      ],
+      "guild": {
+        "id": "11FC9C76-ED64-F011-81AB-F50023EE1BF3",
+        "name": "Mans Gotta Have A",
+        "tag": "Code"
+      },
+      "dateStart": "2026-12-23T22:33:28.000Z",
+      "dateEnd": "2026-12-23T23:09:00.047Z",
+      "dateLabel": "12/23/2026, 5:33:28 PM - 12/23/2026, 6:09:00 PM",
+      "url": "https://HelionQc.github.io/DOL-Combat-Logs/?report=20261223-173328-4h5m",
+      "publishedBy": "HelionQc",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 30,
+        "avgEnemySize": 87
+      }
+    },
+    {
       "id": "20261222-172511-t6fa",
       "title": "Likeacheesecake, Schitz Lit",
       "commanders": [
